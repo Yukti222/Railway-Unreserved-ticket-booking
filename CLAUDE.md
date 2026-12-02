@@ -1,0 +1,1 @@
+Follow `AGENTS.md` strictly before reading or writing any code.

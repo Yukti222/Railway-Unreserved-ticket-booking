@@ -1,0 +1,5 @@
+.env
+*.db
+backend/keys/*.pem
+node_modules/
+__pycache__/

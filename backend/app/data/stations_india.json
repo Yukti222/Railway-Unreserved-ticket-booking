@@ -1,0 +1,82 @@
+[
+  {
+    "station_code": "GWL",
+    "name": "Gwalior Junction",
+    "city": "Gwalior",
+    "state": "Madhya Pradesh",
+    "latitude": 26.2183,
+    "longitude": 78.1828
+  },
+  {
+    "station_code": "BPL",
+    "name": "Bhopal Junction",
+    "city": "Bhopal",
+    "state": "Madhya Pradesh",
+    "latitude": 23.267,
+    "longitude": 77.412
+  },
+  {
+    "station_code": "JHS",
+    "name": "Virangana Lakshmibai Jhansi Junction",
+    "city": "Jhansi",
+    "state": "Uttar Pradesh",
+    "latitude": 25.4484,
+    "longitude": 78.5685
+  },
+  {
+    "station_code": "NDLS",
+    "name": "New Delhi",
+    "city": "Delhi",
+    "state": "Delhi",
+    "latitude": 28.643,
+    "longitude": 77.219
+  },
+  {
+    "station_code": "AGC",
+    "name": "Agra Cantt",
+    "city": "Agra",
+    "state": "Uttar Pradesh",
+    "latitude": 27.1767,
+    "longitude": 78.0081
+  },
+  {
+    "station_code": "CSMT",
+    "name": "Chhatrapati Shivaji Maharaj Terminus",
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "latitude": 18.9398,
+    "longitude": 72.8355
+  },
+  {
+    "station_code": "HWH",
+    "name": "Howrah Junction",
+    "city": "Kolkata",
+    "state": "West Bengal",
+    "latitude": 22.5836,
+    "longitude": 88.3426
+  },
+  {
+    "station_code": "MAS",
+    "name": "MGR Chennai Central",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "latitude": 13.0827,
+    "longitude": 80.2753
+  },
+  {
+    "station_code": "SBC",
+    "name": "KSR Bengaluru City Junction",
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "latitude": 12.9774,
+    "longitude": 77.5700
+  },
+  {
+    "station_code": "INDB",
+    "name": "Indore Junction",
+    "city": "Indore",
+    "state": "Madhya Pradesh",
+    "latitude": 22.7196,
+    "longitude": 75.8577
+  }
+]

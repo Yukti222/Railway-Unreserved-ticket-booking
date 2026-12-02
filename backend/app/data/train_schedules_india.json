@@ -1,0 +1,56 @@
+[
+  {
+    "train_number": "DEMO001",
+    "name": "Demo Central-North Service",
+    "service_status": "ON_TIME",
+    "stops": [
+      {"station_code": "CSMT", "stop_order": 1, "arrival_time": null, "departure_time": "06:00", "day_offset": 0},
+      {"station_code": "BPL", "stop_order": 2, "arrival_time": "18:00", "departure_time": "18:10", "day_offset": 0},
+      {"station_code": "GWL", "stop_order": 3, "arrival_time": "23:00", "departure_time": "23:05", "day_offset": 0},
+      {"station_code": "AGC", "stop_order": 4, "arrival_time": "01:00", "departure_time": "01:05", "day_offset": 1},
+      {"station_code": "NDLS", "stop_order": 5, "arrival_time": "04:30", "departure_time": null, "day_offset": 1}
+    ]
+  },
+  {
+    "train_number": "DEMO002",
+    "name": "Demo North-Central Service",
+    "service_status": "DELAYED",
+    "stops": [
+      {"station_code": "NDLS", "stop_order": 1, "arrival_time": null, "departure_time": "07:00", "day_offset": 0},
+      {"station_code": "AGC", "stop_order": 2, "arrival_time": "09:30", "departure_time": "09:40", "day_offset": 0},
+      {"station_code": "GWL", "stop_order": 3, "arrival_time": "11:30", "departure_time": "11:35", "day_offset": 0},
+      {"station_code": "JHS", "stop_order": 4, "arrival_time": "13:00", "departure_time": "13:10", "day_offset": 0},
+      {"station_code": "BPL", "stop_order": 5, "arrival_time": "17:00", "departure_time": null, "day_offset": 0}
+    ]
+  },
+  {
+    "train_number": "DEMO003",
+    "name": "Demo East-South Service",
+    "service_status": "HEAVY_DELAY_BLOCKED",
+    "stops": [
+      {"station_code": "HWH", "stop_order": 1, "arrival_time": null, "departure_time": "05:30", "day_offset": 0},
+      {"station_code": "NDLS", "stop_order": 2, "arrival_time": "06:00", "departure_time": "06:10", "day_offset": 1},
+      {"station_code": "AGC", "stop_order": 3, "arrival_time": "08:40", "departure_time": "08:45", "day_offset": 1},
+      {"station_code": "BPL", "stop_order": 4, "arrival_time": "17:30", "departure_time": "17:40", "day_offset": 1}
+    ]
+  },
+  {
+    "train_number": "DEMO004",
+    "name": "Demo West-Central Service",
+    "service_status": "CANCELLED",
+    "stops": [
+      {"station_code": "INDB", "stop_order": 1, "arrival_time": null, "departure_time": "08:00", "day_offset": 0},
+      {"station_code": "BPL", "stop_order": 2, "arrival_time": "11:00", "departure_time": "11:10", "day_offset": 0},
+      {"station_code": "GWL", "stop_order": 3, "arrival_time": "16:00", "departure_time": null, "day_offset": 0}
+    ]
+  },
+  {
+    "train_number": "DEMO005",
+    "name": "Demo South Service",
+    "service_status": "SUSPENDED",
+    "stops": [
+      {"station_code": "MAS", "stop_order": 1, "arrival_time": null, "departure_time": "09:15", "day_offset": 0},
+      {"station_code": "SBC", "stop_order": 2, "arrival_time": "16:00", "departure_time": null, "day_offset": 0}
+    ]
+  }
+]
